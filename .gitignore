@@ -1,0 +1,46 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+node_modules/
+dist/
+staticfiles/
+media/
+private_uploads/
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.sqlite3
+media/
+local_storage/
+
+# Frontend
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+node_modules/
+dist/
